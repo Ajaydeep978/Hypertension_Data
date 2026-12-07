@@ -45,3 +45,11 @@ python -m streamlit run app.py
 Open the Local URL printed in the terminal. Use **Age band** to filter the records and **Compare by** to switch between physical activity and family history.
 
 [Open the live Streamlit dashboard](https://hypertensiondata-bxhf3ynyqpenj4oagwdzu2.streamlit.app/)
+
+## Live dashboard verification
+
+| Selection | Observed result |
+| --- | --- |
+| All age bands, Physical activity | 5,000 records, 1,750 cases, 35.0% recorded hypertension |
+| 60 and over, Physical activity | 1,393 records, 810 cases, 58.1% overall for the selected age band. The chart showed 70.5% for Sedentary and 32.1% for Active. |
+| 60 and over, Family history | The chart showed 52.5% without a family history and 68.0% with a family history. |
