@@ -23,6 +23,11 @@ def load_data(path):
 
 
 csv_path = Path(__file__).with_name("hypertension_dashboard_data.csv")
+
+if not csv_path.is_file():
+    st.error(f"Missing data file: {csv_path.name}. Place it next to app.py.")
+    st.stop()
+
 data = load_data(csv_path)
 
 st.title("Hypertension patterns")
