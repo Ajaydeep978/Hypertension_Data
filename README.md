@@ -21,6 +21,18 @@ The dataset contains 5,000 records, including 1,750 with recorded hypertension (
 - `Hypertension` is the outcome column. The dashboard calculates each percentage by dividing the number of records labelled `Yes` by the total number of records in that group.
 - Alcohol consumption was missing in 1,368 records (27.36%). Those records were kept, and their alcohol values were labelled `Not recorded`.
 - Age was grouped into three bands: under 40, 40–59, and 60 and over.
+
+## Reproduce the notebook analysis
+
+1. Open `hypertension_analysis(2).ipynb` in Google Colab.
+2. In Colab's **Files** panel, upload `hypertension_dataset_5000 (1).csv`.
+   Keep the space before `(1)` so the filename matches the notebook.
+3. Select **Runtime → Run all** to execute the cells in order.
+4. Check that the data-loading cell reports `(5000, 18)` and that the
+   family history, physical activity, and BMI charts appear.
+5. Confirm that the final code cell prints `Rows exported: 5000`.
+   It creates `hypertension_dashboard_data.csv` for the Streamlit app.
+
 ## Run the dashboard locally
 
 Open a terminal in the repository folder. Keep `app.py` and `hypertension_dashboard_data.csv` in the same folder.
