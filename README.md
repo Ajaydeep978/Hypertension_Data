@@ -14,6 +14,13 @@ The dataset contains 5,000 records, including 1,750 with recorded hypertension (
 | `hypertension_dashboard_data.csv` | Prepared dataset used by the dashboard |
 | `requirements.txt` | Python packages required by the dashboard |
 
+## Dataset and preprocessing
+
+- `hypertension_dataset_5000 (1).csv` is the original input for the analysis notebook.
+- `hypertension_dashboard_data.csv` is the notebook's output. It includes the `Age_Band` column used by the Streamlit dashboard.
+- `Hypertension` is the outcome column. The dashboard calculates each percentage by dividing the number of records labelled `Yes` by the total number of records in that group.
+- Alcohol consumption was missing in 1,368 records (27.36%). Those records were kept, and their alcohol values were labelled `Not recorded`.
+- Age was grouped into three bands: under 40, 40–59, and 60 and over.
 ## Run the dashboard locally
 
 Open a terminal in the repository folder. Keep `app.py` and `hypertension_dashboard_data.csv` in the same folder.
