@@ -14,4 +14,15 @@ The dataset contains 5,000 records, including 1,750 with recorded hypertension (
 | `hypertension_dashboard_data.csv` | Prepared dataset used by the dashboard |
 | `requirements.txt` | Python packages required by the dashboard |
 
+## Run the dashboard locally
+
+Open a terminal in the repository folder. Keep `app.py` and `hypertension_dashboard_data.csv` in the same folder.
+
+```bash
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+Open the Local URL printed in the terminal. Use **Age band** to filter the records and **Compare by** to switch between physical activity and family history.
+
 [Open the live Streamlit dashboard](https://hypertensiondata-bxhf3ynyqpenj4oagwdzu2.streamlit.app/)
