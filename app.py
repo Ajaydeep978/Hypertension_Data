@@ -39,6 +39,14 @@ st.caption(
     f"{data['Recorded_HTN'].mean():.1%} recorded hypertension"
 )
 
+st.subheader("Age distribution")
+age_counts = data["Age_Band"].value_counts()
+age_breakdown = " · ".join(
+    f"{band}: {age_counts.get(band, 0):,}"
+    for band in AGE_BANDS
+)
+st.write(age_breakdown)
+
 st.header("Explore the dataset")
 age_control, comparison_control = st.columns(2)
 selected_age = age_control.selectbox("Age band", ["All age bands", *AGE_BANDS])
