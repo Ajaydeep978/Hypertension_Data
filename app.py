@@ -112,3 +112,16 @@ st.caption(
     "Each bar shows recorded cases as a percentage of records in that group. "
     "These comparisons describe associations in the dataset."
 )
+
+with st.expander("Interpreting the dashboard"):
+    st.markdown(
+        f"""
+        - The age distribution describes the full dataset of {len(data):,} records.
+        - The summary cards describe the current age selection.
+        - Hover over a bar to see the number of recorded cases and the total
+          number of records used to calculate that percentage.
+
+        These figures describe group differences. Establishing what caused
+        those differences would require further analysis.
+        """
+    )
